@@ -407,7 +407,9 @@ jobs:
         if: steps.native-cache.outputs.cache-hit != 'true'
         with:
           java-version: '25'
-          distribution: 'graalvm'
+          # Quarkus 4 does not work with Oracle GraalVM 25.0.x (https://github.com/quarkusio/quarkus/issues/58350),
+          # the community edition has the required backport
+          distribution: 'graalvm-community'
           github-token: ${{ secrets.GITHUB_TOKEN }}
           native-image-musl: ${{ matrix.os.musl == true }}
 
