@@ -8,9 +8,9 @@
   }
  },
  "https://maven.legacyfabric.net": {
-  "net/legacyfabric#fabric-installer/1.1.1": {
-   "jar": "sha256-WSPXX9VJlD3u3XnsIJ6Y+/wQCwMZTlKWYeFRk7Pc/r0=",
-   "pom": "sha256-2wtkfqXM3yWrqcPu5wERZ5DFpremMu5b/vOUdveYTic="
+  "net/legacyfabric#fabric-installer/1.1.2": {
+   "jar": "sha256-Yi12DkUNgaBJJatVFKG7nKTOVv4tH/O1GYDhKCIes38=",
+   "pom": "sha256-IdAFKf8X8e3be3vKxn0fAkPXZUEZgLCD+UlYUplfWd4="
   }
  },
  "https://plugins.gradle.org/m2/io": {
