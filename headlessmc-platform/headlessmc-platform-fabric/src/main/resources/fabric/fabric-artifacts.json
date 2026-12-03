@@ -11,10 +11,10 @@
     "net.legacyfabric:fabric-installer": {
         "group": "net.legacyfabric",
         "name": "fabric-installer",
-        "version": "1.1.1",
-        "fileName": "fabric-installer-1.1.1.jar",
-        "size": 193716,
-        "sha256": "5923d75fd549943deedd79ec209e98fbfc100b03194e529661e15193b3dcfebd",
+        "version": "1.1.2",
+        "fileName": "fabric-installer-1.1.2.jar",
+        "size": 196512,
+        "sha256": "622d760e450d81a04925ab5514a1bb9ca4ce56fe2d1ff3b51980e128221eb37f",
         "repository": "https://maven.legacyfabric.net"
     }
 }
