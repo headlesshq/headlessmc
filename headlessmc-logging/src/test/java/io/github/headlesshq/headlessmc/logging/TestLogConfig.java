@@ -3,8 +3,6 @@ package io.github.headlesshq.headlessmc.logging;
 import io.quarkus.runtime.configuration.MemorySize;
 import org.jboss.logmanager.Level;
 
-import java.math.BigInteger;
-
 /**
  * A {@link LogConfig} which does not need a config to be built.
  */
@@ -29,7 +27,7 @@ record TestLogConfig(
 
     @Override
     public MemorySize maxFileSize() {
-        return new MemorySize(BigInteger.valueOf(10 * 1024 * 1024));
+        return MemorySize.of(10 * 1024 * 1024);
     }
 
     @Override

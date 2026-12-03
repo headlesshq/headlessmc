@@ -2,7 +2,6 @@ package io.github.headlesshq.headlessmc.logging;
 
 import io.github.headlesshq.headlessmc.config.DynamicConfig;
 import io.quarkus.runtime.configuration.MemorySize;
-import io.quarkus.runtime.configuration.MemorySizeConverter;
 import io.quarkus.runtime.logging.LevelConverter;
 import io.smallrye.config.ConfigMapping;
 import io.smallrye.config.WithConverter;
@@ -60,7 +59,6 @@ public interface LogConfig extends DynamicConfig {
      * @return the size the log file may reach before it is rotated.
      */
     @WithDefault("10M")
-    @WithConverter(MemorySizeConverter.class)
     MemorySize maxFileSize();
 
     /**

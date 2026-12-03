@@ -383,7 +383,7 @@ jobs:
             {"os":{"os":"windows-latest","name":"headlessmc-launcher-windows-x64"}},
             {"os":{"os":"ubuntu-24.04-arm","name":"headlessmc-launcher-linux-arm64"}},
             {"os":{"os":"macos-latest","name":"headlessmc-launcher-macos-arm64"}},
-            {"os":{"os":"macos-15-intel","name":"headlessmc-launcher-macos-x64"}}
+            {"os":{"os":"macos-15-intel","name":"headlessmc-launcher-macos-x64","distribution":"liberica"}}
           ]' || '[]') }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -407,7 +407,14 @@ jobs:
         if: steps.native-cache.outputs.cache-hit != 'true'
         with:
           java-version: '25'
-          distribution: 'graalvm'
+          # Quarkus 4 does not work with Oracle GraalVM 25.0.x (https://github.com/quarkusio/quarkus/issues/58350),
+          # the community edition has the required backport. GraalVM CE has no macOS x64 builds for JDK 25 and
+          # Oracle GraalVM stopped at 25.0.1 there, so macOS x64 uses Liberica NIK (25.0.4, setup-graalvm cannot
+          # resolve the newer 4-part NIK versions).
+          distribution: ${{ matrix.os.distribution || 'graalvm-community' }}
+          # Quarkus 4 needs GraalVM 25.0.4+, which GraalVM CE only ships as innovation releases (25i2 and later).
+          # java-version alone resolves to the last jdk-25.0.x release (25.0.2).
+          version: ${{ !matrix.os.distribution && '25i-latest' || '' }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           native-image-musl: ${{ matrix.os.musl == true }}
 

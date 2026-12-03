@@ -23,8 +23,7 @@ fi
 if [ "$SEPARATE_NATIVE_BUILD" = "true" ]; then
   ./gradlew --stop
   cd headlessmc-application/build/native-sources
-  # word splitting is intended, the args file is space separated
-  # shellcheck disable=SC2046
-  native-image $(cat native-image.args)
+  # Quarkus 4 quotes the arguments in native-image.args, so it must be passed as an argument file
+  native-image @native-image.args
   mv headlessmc-application-*-runner ..
 fi
