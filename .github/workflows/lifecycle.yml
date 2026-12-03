@@ -410,6 +410,9 @@ jobs:
           # Quarkus 4 does not work with Oracle GraalVM 25.0.x (https://github.com/quarkusio/quarkus/issues/58350),
           # the community edition has the required backport
           distribution: 'graalvm-community'
+          # Quarkus 4 needs GraalVM 25.0.4+, which GraalVM CE only ships as innovation releases (25i2 and later).
+          # java-version alone resolves to the last jdk-25.0.x release (25.0.2).
+          version: '25i-latest'
           github-token: ${{ secrets.GITHUB_TOKEN }}
           native-image-musl: ${{ matrix.os.musl == true }}
 
