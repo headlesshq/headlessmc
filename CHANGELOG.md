@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.0-RC10](https://github.com/headlesshq/headlessmc/compare/3.0.0-RC9...3.0.0-RC10) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** publish to maven central from a re-runnable workflow ([fd8c6e7](https://github.com/headlesshq/headlessmc/commit/fd8c6e795006dfa2f349da8ea56bc725b4933ed9))
+* **deps:** update dependency net.legacyfabric:fabric-installer to v1.1.2 ([#594](https://github.com/headlesshq/headlessmc/issues/594)) ([8a20608](https://github.com/headlesshq/headlessmc/commit/8a206083f3ef2be3a4d8de43c2d19962e2facf9f))
+* **deps:** update jline to v4.7.1 ([#592](https://github.com/headlesshq/headlessmc/issues/592)) ([f9c7ba9](https://github.com/headlesshq/headlessmc/commit/f9c7ba9a18d92e7ed36dd3e252bd6be6175d58c2))
+
 ## [3.0.0-RC9](https://github.com/headlesshq/headlessmc/compare/3.0.0-RC8...3.0.0-RC9) (2026-11-16)
 
 
