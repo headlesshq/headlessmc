@@ -1,6 +1,6 @@
 [versions]
 jline = "4.7.1"
-quarkus = "4.0.1"
+quarkus = "4.0.2"
 asm = "9.11.1"
 resilience4j = "2.4.0"
 
