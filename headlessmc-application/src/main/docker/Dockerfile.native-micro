@@ -19,7 +19,7 @@
 # The `quay.io/quarkus/ubi9-quarkus-micro-image:2.0` base image is based on UBI 9.
 # To use UBI 8, switch to `quay.io/quarkus/quarkus-micro-image:2.0`.
 ###
-FROM quay.io/quarkus/ubi9-quarkus-micro-image:2.0@sha256:b45948533f69e1e2b05165ab74536469a8d7bc9aa927bddafa82dbcbcd62d1b8
+FROM quay.io/quarkus/ubi9-quarkus-micro-image:2.0@sha256:b1df53dc957177b97d4c423b2019556a41e373bf68236ac5526812641f3538ad
 WORKDIR /work/
 RUN chown 1001 /work \
     && chmod "g+rwX" /work \
