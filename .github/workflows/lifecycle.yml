@@ -414,7 +414,7 @@ jobs:
           distribution: ${{ matrix.os.distribution || 'graalvm-community' }}
           # Quarkus 4 needs GraalVM 25.0.4+, which GraalVM CE only ships as innovation releases (25i2 and later).
           # java-version alone resolves to the last jdk-25.0.x release (25.0.2).
-          version: ${{ !matrix.os.distribution && '25i-latest' || '' }}
+          version: 25.2.4
           github-token: ${{ secrets.GITHUB_TOKEN }}
           native-image-musl: ${{ matrix.os.musl == true }}
 
